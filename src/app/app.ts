@@ -1,13 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 import { Entete } from './entete/entete';
+import { DarkSection } from './dark-section/dark-section';
+import { LightSection } from './light-section/light-section';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Entete],
+  imports: [Entete, DarkSection, LightSection],
   standalone: true,
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.scss'
 })
 export class App {
   title = 'cv_bootstrap';

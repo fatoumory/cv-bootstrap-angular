@@ -1,0 +1,64 @@
+// VARIABLES
+$color-dark: #494641;
+$color-light: #eff3fe;
+$font-sansation: 'sansation', sans-serif;
+$font-size-large: 38px;
+$font-size-small: 20px;
+$border-width: 2px;
+
+// ZONES DE COULEURS
+
+.lightZone {
+    background-color: $color-light;
+    color: $color-dark;
+
+    > div > main > div > section > h1,
+    header section h1 {
+        border-bottom: $border-width solid $color-dark;
+        font-size: $font-size-large;
+    }
+
+    section section h1 {
+        border-bottom: none !important;
+        font-size: $font-size-small !important;
+    }
+}
+
+.darkZone {
+    background-color: $color-dark;
+    color: $color-light;
+
+    section > h1 {
+        border-bottom: $border-width solid $color-light !important;
+        font-size: $font-size-large;
+    }
+}
+
+
+div > section > h1 {
+    border-bottom: $border-width solid $color-dark;
+}
+
+// CONTAINER
+.container {
+    border: $border-width solid $color-dark;
+}
+
+// POLICE SANSATION
+@font-face {
+    font-family: 'sansation';
+    src: url('assets/resources/fonts/sansation/Sansation_Regular.ttf') format('truetype');
+}
+
+header span {
+    font-size: $font-size-large;
+    font-family: $font-sansation;
+}
+
+// RESPONSIVE - DESKTOP
+@media (min-width: 992px) {
+    header > div:first-child {
+        display: flex;
+        flex-direction: column;
+    }
+}

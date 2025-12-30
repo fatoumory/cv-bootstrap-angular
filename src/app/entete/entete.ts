@@ -5,7 +5,7 @@ import { Component } from '@angular/core';
   imports: [],
   // standalone: true,
   templateUrl: './entete.html',
-  styleUrl: './entete.css',
+  styleUrl: './entete.scss',
 })
 export class Entete {
 

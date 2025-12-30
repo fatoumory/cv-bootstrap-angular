@@ -1,0 +1,68 @@
+// Couleurs du TP (Partie 2)
+$color-dark: #494641; //couleur sombre
+$color-light: #eff3fe; //couleur claire
+
+// Override Bootstrap
+$primary : $color-dark;
+$secondary : $color-light;
+
+// Import bootstrap
+@import "bootstrap/scss/bootstrap";
+
+body {
+  background-color: $secondary;
+  color: $primary;
+}
+
+div> main > div> section> h1,
+header section h1{
+    border-bottom: 2px solid $primary;
+    font-size: 38px;
+}
+
+
+div>div>section>h1 {
+    border-bottom:  2px solid $secondary ;
+}
+
+section section h1 {
+    border-bottom: none !important;
+    font-size: 20px !important;
+}
+
+
+.container {
+    border: 2px solid $primary;
+}
+
+@font-face {
+    font-family: 'sansation';
+    src: url('assets/resources/fonts/sansation/Sansation_Regular.ttf') format('truetype');
+}
+
+header span{
+    font-size: 38px;
+    font-family: 'sansation', sans-serif;
+}
+
+@media (min-width: 992px) {
+    header > div:first-child {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+// .darkZone p {
+//     white-space: normal;
+//     word-break: keep-all;
+// }
+
+// .darkZone section {
+//     word-wrap: normal;
+// }
+
+// /* Assure que les éléments de liste ne se coupent pas */
+// .darkZone ul li {
+//     white-space: normal;
+// }

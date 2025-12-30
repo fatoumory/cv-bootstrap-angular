@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'app-dark-section',
   imports: [],
   templateUrl: './dark-section.html',
-  styleUrl: './dark-section.css',
+  styleUrl: './dark-section.scss',
 })
 export class DarkSection {
 

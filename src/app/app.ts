@@ -7,7 +7,7 @@ import { Entete } from './entete/entete';
   imports: [RouterOutlet, Entete],
   standalone: true,
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.scss'
 })
 export class App {
   title = 'cv_bootstrap';

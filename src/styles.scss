@@ -1,81 +1,64 @@
+// VARIABLES
 $color-dark: #494641;
 $color-light: #eff3fe;
+$font-sansation: 'sansation', sans-serif;
+$font-size-large: 38px;
+$font-size-small: 20px;
+$border-width: 2px;
+
+// ZONES DE COULEURS
 
 .lightZone {
     background-color: $color-light;
     color: $color-dark;
+
+    > div > main > div > section > h1,
+    header section h1 {
+        border-bottom: $border-width solid $color-dark;
+        font-size: $font-size-large;
+    }
+
+    section section h1 {
+        border-bottom: none !important;
+        font-size: $font-size-small !important;
+    }
 }
 
 .darkZone {
     background-color: $color-dark;
     color: $color-light;
+
+    section > h1 {
+        border-bottom: $border-width solid $color-light !important;
+        font-size: $font-size-large;
+    }
 }
 
-.lightZone > div> main > div> section> h1,
-header section h1{
-    border-bottom: 2px solid $color-dark ;
-    font-size: 38px;
+
+div > section > h1 {
+    border-bottom: $border-width solid $color-dark;
 }
 
-.darkZone section> h1{
-    border-bottom: 2px solid $color-light !important;
-    font-size: 38px;
-}
-
-.lightZone section section h1 {
-    border-bottom: none !important;
-    font-size: 20px !important;
-}
-// .lightZone {
-//   h1 {
-//     border-bottom: 2px solid #494641;
-//   }
-
-//   section {
-//     section {
-//       h1 {
-//         border: none;
-//       }
-//     }
-//   }
-// }
-
-
-
-
-
+// CONTAINER
 .container {
-    border: 2px solid $color-dark;
+    border: $border-width solid $color-dark;
 }
 
+// POLICE SANSATION
 @font-face {
     font-family: 'sansation';
     src: url('assets/resources/fonts/sansation/Sansation_Regular.ttf') format('truetype');
 }
 
-header span{
-    font-size: 38px;
-    font-family: 'sansation', sans-serif;
+header span {
+    font-size: $font-size-large;
+    font-family: $font-sansation;
 }
 
+// RESPONSIVE - DESKTOP
 @media (min-width: 992px) {
     header > div:first-child {
         display: flex;
         flex-direction: column;
     }
-
-}
-
-.darkZone p {
-    white-space: normal;
-    word-break: keep-all;
-}
-
-.darkZone section {
-    word-wrap: normal;
-}
-
-/* Assure que les éléments de liste ne se coupent pas */
-.darkZone ul li {
-    white-space: normal;
 }
